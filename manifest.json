@@ -1,0 +1,8 @@
+{
+  "name": "Gestor de Estudio",
+  "short_name": "Velygest",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000"
+}
